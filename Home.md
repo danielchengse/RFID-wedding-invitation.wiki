@@ -7,7 +7,7 @@ This wiki is the main source of documentation for developers working with this p
 ## Quick navigation
 | About Project | Setup Guide | Technical Documentation |
 | ------------- | ----------- | ----------------------- |
-| Why we built it and what it does  | A step-by-step guide to run the project  | Detailed technical documentation |
+| Why it was built and what it does  | A step-by-step guide to run the project  | Detailed technical documentation |
 		
 ## Questions or need help?
 Check out our Contact us page for different ways of getting in touch.
